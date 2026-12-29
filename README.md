@@ -1,3 +1,5 @@
+<div align="center">
+
 # تيوس راديو | TEOS Radio — صوت المحروسة
 
 [![Live Domain](https://img.shields.io/badge/Live-radio.teosegypt.com-d4af37?style=for-the-badge&logo=cloudflare&logoColor=white)](https://radio.teosegypt.com)
@@ -13,11 +15,15 @@
 [![Alexandria](https://img.shields.io/badge/From-Alexandria%2C%20Egypt-0b3d2e?style=for-the-badge)](https://github.com/Elmahrosa)
 [![Rights](https://img.shields.io/badge/Rights-All%20Reserved-5b6b82?style=for-the-badge)](LICENSE.md)
 
-> **من الإسكندرية إلى مصر كلها، ومن مصر إلى العالم**
->
-> **القانون فوق الكود | Law Over Code**
->
-> **النطاق:** [`radio.teosegypt.com`](https://radio.teosegypt.com)
+**من الإسكندرية إلى مصر كلها، ومن مصر إلى العالم**
+
+**القانون فوق الكود | Law Over Code**
+
+**النطاق:** [`radio.teosegypt.com`](https://radio.teosegypt.com)
+
+</div>
+
+---
 
 موقع عربي كامل باتجاه RTL لمحطة **تيوس راديو — صوت المحروسة**، محطة إذاعية مصرية سيادية من الإسكندرية يقدّمها **أيمن سيف**. هوية بصرية بطابع cotton candy مع شعار ذهبي عربي/إنجليزي، وإطار كحلي وذهبي رصين، متجاوب بالكامل، بلا اعتماديات تثبيت أو خطوات بناء.
 
@@ -133,4 +139,18 @@ teosRadio/
 
 جميع الحقوق محفوظة. التفاصيل في [`LICENSE.md`](LICENSE.md).
 
-**تيوس راديو — صوت المحروسة · من الإسكندرية، مصر**
+---
+
+<div align="center">
+
+**تيوس راديو — صوت المحروسة**
+
+**أيمن سيف · Ayman Seif**
+
+Founder & CEO, Elmahrosa International
+
+[radio.teosegypt.com](https://radio.teosegypt.com) · الإسكندرية، مصر
+
+**القانون فوق الكود | Law Over Code**
+
+</div>
