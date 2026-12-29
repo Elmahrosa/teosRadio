@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TEOS Radio - player test</title>
+<style>body{background:#081529;color:#f4efe4;font-family:Arial,sans-serif;text-align:center;padding:40px 20px}audio{width:100%;max-width:420px}</style>
+</head>
+<body>
+<h1>TEOS Radio - player test</h1>
+<div id="box">
+<audio id="player" controls preload="none"></audio>
+<p>Source: Quran Radio, Cairo. Test only, not a TEOS Radio broadcast.</p>
+</div>
+<script>
+if (new Date() < new Date(2027, 0, 6)) {
+  document.getElementById('player').src = 'https://stream.radiojar.com/8s5u5tpdtwzuv';
+} else {
+  document.getElementById('box').textContent = 'The test has ended.';
+}
+</script>
+</body>
+</html>
