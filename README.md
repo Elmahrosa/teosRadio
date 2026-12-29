@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # تيوس راديو | TEOS Radio — صوت المحروسة
 
 [![Live Domain](https://img.shields.io/badge/Live-radio.teosegypt.com-d4af37?style=for-the-badge&logo=cloudflare&logoColor=white)](https://radio.teosegypt.com)
@@ -120,3 +121,6 @@ teosRadio/
 
 Built in Alexandria by **Ayman Seif** · **Elmahrosa International**
 **القانون فوق الكود | Law Over Code**
+=======
+# teosRadio
+>>>>>>> 91068c70f0a70d8ff9f9aec5124519864bafd592
