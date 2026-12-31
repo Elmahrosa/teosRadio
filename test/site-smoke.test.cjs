@@ -23,10 +23,9 @@ test("stream configuration exposes the documented global setting", () => {
 
 test("mobile navigation remains visible without a missing menu control", () => {
   const html = read("index.html");
-  const mobileRules = html.match(/@media\s*\(max-width:\s*800px\)\)\s*\{([^}]+(?:\}[^}]*)?)\}/);
-  assert.ok(mobileRules, "expected the mobile breakpoint");
-  assert.doesNotMatch(mobileRules[1], /\.nav\s*\{\s*display:\s*none/);
-  assert.match(mobileRules[1], /\.nav\s*\{[^}]*display:\s*flex/);
+  assert.ok(html.includes("@media(max-width:800px)"), "expected the mobile breakpoint");
+  assert.ok(html.includes(".nav{display:flex;width:100%"), "mobile navigation must remain visible");
+  assert.ok(!html.includes(".nav{display:none"), "mobile navigation must not be hidden");
 });
 
 test("custom domain matches the canonical URL", () => {
