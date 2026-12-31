@@ -39,7 +39,7 @@ Invoke-WebRequest https://radio.teosegypt.com -Method Head
 ## 5. قبل الإعلان عن «بث مباشر»
 - ارفع الملفات الصوتية وفق [`assets/audio/README.md`](../assets/audio/README.md).
 - ضع صورة الهوية البصرية في `assets/img/cotton-candy-hero.png` واجعل `heroImageUploaded: true` في `assets/js/config.js`.
-- أضف رابط البث الحقيقي (HLS `.m3u8` أو MP3/AAC) في `liveStreamUrl` داخل `assets/js/config.js`.
+- أضف رابط بث مباشر حقيقياً في `liveStreamUrl` داخل `assets/js/config.js`. الصيغ المباشرة MP3/AAC هي الخيار المدعوم على نطاق أوسع. يعمل HLS (`.m3u8`) فقط في المتصفحات التي تدعم HLS أصلياً؛ الصفحة المنشورة حالياً لا تحمّل مكتبة `hls.js`.
 - حدّث «سجل الثقة» بأي إنتاج جديد، ولا تُعلن عن بث مباشر قبل تشغيله فعلياً.
 
 ---
